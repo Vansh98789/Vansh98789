@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/vansh-maheshwari2004/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white"/></a>
   <a href="mailto:vanshmaheshwari2004.vm@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/Vansh98789/Vansh98789/blob/main/Vansh_Maheshwari_Resume.pdf"><img src="https://img.shields.io/badge/Resume-000000?logo=read-the-docs&logoColor=white"/></a>
+  <a href="https://github.com/Vansh98789/Vansh98789/blob/main/Vansh_Maheshwari_Resume_2026.pdf"><img src="https://img.shields.io/badge/Resume-000000?logo=read-the-docs&logoColor=white"/></a>
 </p>
 
 ---
